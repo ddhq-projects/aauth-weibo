@@ -1,6 +1,6 @@
 # AGENTS: `aauth-weibo`
 
-Отдельный addon к `aauth`: только Sina Weibo. Общие пользователи, связи,
+Отдельный addon к [AAuth](https://github.com/ddhq-projects/aauth): только Sina Weibo. Общие пользователи, связи,
 flow, сессии, настройки, аудит и HTTP-транспорт остаются в core.
 
 - Не создавать здесь JWT, cookie-сессии, таблицы пользователей, отдельный

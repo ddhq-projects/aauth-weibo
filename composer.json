@@ -13,5 +13,6 @@
   },
   "config": {
     "sort-packages": true
-  }
+  },
+  "homepage": "https://github.com/ddhq-projects/aauth"
 }

@@ -1,6 +1,8 @@
 # AAuth Weibo — Sina Weibo для AAuth
 
-Отдельный addon к `aauth`, регистрирующий только провайдера `weibo` (Sina
+Базовый плагин (обязателен): [AAuth](https://github.com/ddhq-projects/aauth).
+
+Отдельный addon к [AAuth](https://github.com/ddhq-projects/aauth), регистрирующий только провайдера `weibo` (Sina
 Weibo OAuth 2.0). В закреплённом HybridAuth 3.13.0 адаптера Weibo/Sina нет,
 поэтому провайдер реализован прямым адаптером через `CoreApi::http()` по
 образцу VK ID / Sber ID.
